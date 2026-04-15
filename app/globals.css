@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Dropcheck brand palette */
+  --color-primary: #FF6B35;
+  --color-secondary: #FFD23F;
+  --color-accent: #EE4266;
+  --color-background: #0A1628;
+  --color-foreground: #F0F4F8;
+
+  /* Font variables */
+  --font-heading: var(--font-space-mono);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-space-mono);
+}
+
+:root {
+  --font-heading: var(--font-space-mono);
+  --font-body: var(--font-inter);
+}
+
+body {
+  background: #0A1628;
+  color: #F0F4F8;
+  font-family: var(--font-body), system-ui, sans-serif;
+}
